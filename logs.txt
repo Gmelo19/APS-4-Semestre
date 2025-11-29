@@ -1,0 +1,42 @@
+Inicio: 2021-11-16T19:50:49.746816600
+Termino: 2021-11-16T19:50:49.760779600
+Duração: 13ms
+Elementos ordenados: 100000
+Algoritmo: QuickSort
+
+
+Inicio: 2021-11-16T19:50:49.746816600
+Termino: 2021-11-16T19:50:49.773743900
+Duração: 26ms
+Elementos ordenados: 100000
+Algoritmo: MergeSort
+
+
+Inicio: 2021-11-16T19:50:49.746816600
+Termino: 2021-11-16T19:51:10.295640200
+Duração: 20548ms
+Elementos ordenados: 100000
+Algoritmo: BubbleSort
+
+
+Inicio: 2021-11-19T19:09:20.467214400
+Termino: 2021-11-19T19:09:20.468217400
+Duração: 1ms
+Elementos ordenados: 1000
+Algoritmo: QuickSort
+
+
+Inicio: 2021-11-19T19:09:20.517218800
+Termino: 2021-11-19T19:09:20.519217300
+Duração: 1ms
+Elementos ordenados: 1000
+Algoritmo: MergeSort
+
+
+Inicio: 2021-11-19T19:09:20.523224
+Termino: 2021-11-19T19:09:20.540210600
+Duração: 16ms
+Elementos ordenados: 1000
+Algoritmo: BubbleSort
+
+
